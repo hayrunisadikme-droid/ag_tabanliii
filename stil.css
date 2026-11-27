@@ -49,7 +49,6 @@ nav a {
   color: var(--arkaplan);
   padding: 0.5rem 0.8rem;
   border-radius: 4px;
-  transition: background-color 0.3s ease;
 }
 nav a:hover {
   background-color: var(--ana-renk);
@@ -58,13 +57,12 @@ nav a:hover {
 article {
   background-color: var(--arkaplan);
   border-radius: 8px;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--ana-renk);
   padding: 1.5rem;
 }
 article img {
   max-width: 100%;
   height: auto;
-  object-fit: cover;
   border-radius: 8px;
 }
 h3,
@@ -120,7 +118,6 @@ h2 {
   border-radius: 8px;
   cursor: pointer;
   font-weight: bold;
-  transition: all 0.3s ease;
 }
 #filtreler button:hover {
   background-color: var(--ikincil-renk);
@@ -130,6 +127,7 @@ h2 {
   padding: 3rem 1.5rem;
   text-align: center;
   background-color: var(--ana-renk);
+  border: 1px solid var(--ikincil-renk);
   border-radius: 8px;
   margin: 2rem 1.5rem;
 }
@@ -146,7 +144,6 @@ h2 {
   padding: 0.8rem 1.5rem;
   border-radius: 8px;
   text-decoration: none;
-  transition: background-color 0.3s ease;
 }
 .hero .btn:hover {
   background-color: var(--yazi-renk);
@@ -173,4 +170,119 @@ h2 {
   border-left: 5px solid var(--ikincil-renk);
   font-style: italic;
   border-radius: 4px;
+}
+.admin-paneli {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+.mevcut-tarifler,
+.yeni-tarif-ekle {
+  background-color: var(--arkaplan);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid var(--ana-renk);
+  margin-bottom: 2.5rem;
+}
+.mevcut-tarifler h2,
+.yeni-tarif-ekle h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+.yeni-tarif-ekle table {
+  width: 100%;
+}
+.yeni-tarif-ekle td {
+  padding: 0.6rem 0.5rem;
+  vertical-align: top;
+}
+.yeni-tarif-ekle td:first-child {
+  width: 150px;
+  font-weight: bold;
+}
+.yeni-tarif-ekle input[type="text"],
+.yeni-tarif-ekle textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid var(--ana-renk);
+  border-radius: 6px;
+  font: inherit;
+}
+.yeni-tarif-ekle textarea {
+  min-height: 90px;
+}
+.yeni-tarif-ekle input[type="text"]:focus,
+.yeni-tarif-ekle textarea:focus {
+  outline: none;
+  border-color: var(--ikincil-renk);
+}
+.btn-ekle {
+  background-color: var(--vurgu-yesil);
+  color: var(--arkaplan);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn-ekle:hover {
+  background-color: var(--yazi-renk);
+}
+.mevcut-tarifler table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+.mevcut-tarifler th {
+  background-color: var(--ikincil-renk);
+  color: var(--arkaplan);
+  text-align: left;
+  padding: 0.9rem 1rem;
+}
+.mevcut-tarifler td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--ana-renk);
+  vertical-align: middle;
+}
+.mevcut-tarifler tbody tr:nth-child(even) {
+  background-color: var(--ana-renk);
+}
+.mevcut-tarifler img {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+}
+.btn-duzenle {
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 5px;
+  color: var(--arkaplan);
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--vurgu-mavi);
+  margin-right: 0.5rem;
+}
+.btn-sil {
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 5px;
+  color: var(--arkaplan);
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--vurgu-turuncu);
+}
+.btn-duzenle:hover,
+.btn-sil:hover {
+  background-color: var(--yazi-renk);
+}
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    margin-top: 1rem;
+  }
 }
