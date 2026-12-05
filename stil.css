@@ -36,10 +36,13 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
   background-color: var(--ikincil-renk);
   padding: 16px;
 }
 nav ul {
+  flex-wrap: wrap;
   display: flex;
   list-style: none;
   gap: 1.5rem;
@@ -275,6 +278,46 @@ h2 {
 .btn-sil:hover {
   background-color: var(--yazi-renk);
 }
+
+#tema {
+  background-color: var(--ana-renk);
+  color: var(--yazi-renk);
+  border: none;
+  padding: 0.5rem 0.8rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#tema:hover {
+  background-color: var(--yazi-renk);
+  color: var(--arkaplan);
+}
+body.karanlik {
+  --arkaplan: #1e1815;
+  --yazi-renk: #f5efe6;
+  --ana-renk: #3a2e28;
+  --ikincil-renk: #a47148;
+}
+body.karanlik footer {
+  background-color: #14100e;
+  color: #d7c4b7;
+}
+.gizli {
+  display: none;
+}
+.bilgi-mesaj {
+  color: var(--vurgu-yesil);
+  font-weight: bold;
+}
+.hata-mesaj {
+  color: var(--vurgu-turuncu);
+  font-weight: bold;
+}
+.yeni-tarif-ekle input.hata,
+.yeni-tarif-ekle textarea.hata {
+  border-color: var(--vurgu-turuncu);
+}
+
 @media (max-width: 600px) {
   header {
     flex-direction: column;
@@ -285,4 +328,12 @@ h2 {
     flex-wrap: wrap;
     margin-top: 1rem;
   }
+  #tema {
+    margin-top: 0.8rem;
+    padding: 0.4rem 0.7rem;
+    font-size: 0.9rem;
+  }
+}
+header img {
+  border-radius: 8px;
 }
