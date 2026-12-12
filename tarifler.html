@@ -22,7 +22,7 @@
       <nav>
         <ul>
           <li><a href="site.html">Ana Sayfa</a></li>
-          <li><a href="tarifler.html">Tarifler</a></li>
+          <li><a href="tarifler.html" class="aktif-sayfa">Tarifler</a></li>
           <li><a href="hakkimizda.html">Hakkımızda</a></li>
           <li><a href="admin.html">Yönetici</a></li>
         </ul>
@@ -30,14 +30,14 @@
       <button id="tema" type="button">Karanlık</button>
     </header>
     <section id="filtreler">
-      <button type="button">Tümü</button>
-      <button type="button">Sıcak Kahveler</button>
-      <button type="button">Soğuk Kahveler</button>
-      <button type="button">Bitki Çayları</button>
+      <button type="button" id="filtreTumu" class="aktif-filtre">Tümü</button>
+      <button type="button" id="filtreSicak">Sıcak Kahveler</button>
+      <button type="button" id="filtreSoguk">Soğuk Kahveler</button>
+      <button type="button" id="filtreBitki">Bitki Çayları</button>
     </section>
     <br />
     <main id="tarif_listesi">
-      <article>
+      <article class="tarif-karti sicak">
         <img
           src="../images/turk_kahvesi.jpg"
           alt="Türk Kahvesi"
@@ -62,7 +62,7 @@
           <li>Köpük oluşunca fincana dökün.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti sicak">
         <img
           src="../images/caffe_latte.jpg"
           alt="Caffè Latte"
@@ -87,7 +87,7 @@
           <li>Üzerine kremalı süt dökün.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti sicak">
         <img
           src="../images/cappuccino.jpg"
           alt="Cappuccino"
@@ -112,7 +112,7 @@
           <li>Üzerini yoğun süt köpüğüyle kaplayıp kakao serpin..</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti sicak">
         <img src="../images/mocha.jpg" alt="Mocha" width="100" height="100" />
         <h3>Mocha</h3>
         <div>
@@ -135,7 +135,7 @@
           <li>Üzerini krem şanti ve çikolata sosu ile süsleyin.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti sicak">
         <img
           src="../images/filtre_kahve.jpg"
           alt="Filtre Kahve"
@@ -161,7 +161,7 @@
           </li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti soguk">
         <img
           src="../images/caramel_macchiato.jpg"
           alt="Caramel Macchiato"
@@ -188,7 +188,7 @@
           <li>Buz ekleyin ve karıştırın.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti soguk">
         <img
           src="../images/iced_latte.png"
           alt="Iced Latte"
@@ -212,7 +212,7 @@
           <li>En üste yavaşça espressoyu ekleyin.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti soguk">
         <img
           src="../images/iced_americano.jpg"
           alt="Iced Americano"
@@ -236,7 +236,7 @@
           <li>Taze demlenmiş espressoyu yavaşça dökün ve karıştırın.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti soguk">
         <img
           src="../images/affogato.jpg"
           alt="Affogato"
@@ -259,7 +259,7 @@
           <li>Dondurma hafifçe erirken servis edin.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti soguk">
         <img src="../images/frappe.png" alt="Frappe" width="100" height="100" />
         <h3>Frappe</h3>
         <div>
@@ -281,7 +281,7 @@
           <li>Üzerine soğuk sütü dökün.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti bitki-cayi">
         <img
           src="../images/yesil_cay.jpg"
           alt="Yeşil Çay"
@@ -305,7 +305,7 @@
           <li>Süzerek bardağa dökün ve limon dilimiyle servis edin.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti bitki-cayi">
         <img
           src="../images/ihlamur.jpg"
           alt="Ihlamur"
@@ -332,7 +332,7 @@
           <li>Fincana süzüp bal ve limon ekleyerek karıştırın.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti bitki-cayi">
         <img
           src="../images/nane_limon.jpg"
           alt="Nane Limon Çayı"
@@ -359,7 +359,7 @@
           <li>Fincana süzerek servis edin.</li>
         </ol>
       </article>
-      <article>
+      <article class="tarif-karti bitki-cayi">
         <img
           src="../images/hibiskus.jpg"
           alt="İced Hibiskus"

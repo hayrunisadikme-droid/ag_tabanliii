@@ -60,3 +60,61 @@ if (tarifEkleDugmesi !== null) {
     }
   });
 }
+
+const filtreTumu = document.querySelector("#filtreTumu");
+const filtreBitki = document.querySelector("#filtreBitki");
+const filtreSicak = document.querySelector("#filtreSicak");
+const filtreSoguk = document.querySelector("#filtreSoguk");
+const tumKartlar = document.querySelectorAll(".tarif-karti");
+
+if (filtreTumu !== null) {
+  function filtrele(secilenKategori, aktifButon) {
+    filtreTumu.classList.remove("aktif-filtre");
+    filtreBitki.classList.remove("aktif-filtre");
+    filtreSicak.classList.remove("aktif-filtre");
+    filtreSoguk.classList.remove("aktif-filtre");
+    aktifButon.classList.add("aktif-filtre");
+
+    for (let i = 0; i < tumKartlar.length; i++) {
+      if (
+        secilenKategori === "tumu" ||
+        tumKartlar[i].classList.contains(secilenKategori)
+      ) {
+        tumKartlar[i].classList.remove("gizli");
+      } else {
+        tumKartlar[i].classList.add("gizli");
+      }
+    }
+  }
+  filtreTumu.addEventListener("click", function () {
+    filtrele("tumu", filtreTumu);
+  });
+  filtreBitki.addEventListener("click", function () {
+    filtrele("bitki-cayi", filtreBitki);
+  });
+  filtreSicak.addEventListener("click", function () {
+    filtrele("sicak", filtreSicak);
+  });
+  filtreSoguk.addEventListener("click", function () {
+    filtrele("soguk", filtreSoguk);
+  });
+}
+
+const girisDugmesi = document.querySelector("#girisDugmesi");
+const yoneticiSifre = document.querySelector("#yoneticiSifre");
+const girisAlani = document.querySelector("#girisAlani");
+const adminPaneli = document.querySelector("#admin-paneli");
+const girisMesaj = document.querySelector("#girisMesaj");
+
+if (girisDugmesi !== null) {
+  girisDugmesi.addEventListener("click", function () {
+    if (yoneticiSifre.value === "haydi123") {
+      girisAlani.classList.add("gizli");
+      adminPaneli.classList.remove("gizli");
+    } else {
+      girisMesaj.textContent = "Hatalı şifre! Tekrar deneyin.";
+      girisMesaj.classList.remove("gizli");
+      girisMesaj.classList.add("hata-mesaj");
+    }
+  });
+}

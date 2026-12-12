@@ -57,6 +57,10 @@ nav a:hover {
   background-color: var(--ana-renk);
   color: var(--yazi-renk);
 }
+nav a.aktif-sayfa {
+  background-color: var(--ana-renk);
+  color: var(--yazi-renk);
+}
 article {
   background-color: var(--arkaplan);
   border-radius: 8px;
@@ -123,6 +127,10 @@ h2 {
   font-weight: bold;
 }
 #filtreler button:hover {
+  background-color: var(--ikincil-renk);
+  color: var(--arkaplan);
+}
+#filtreler button.aktif-filtre {
   background-color: var(--ikincil-renk);
   color: var(--arkaplan);
 }
@@ -204,12 +212,20 @@ h2 {
   font-weight: bold;
 }
 .yeni-tarif-ekle input[type="text"],
-.yeni-tarif-ekle textarea {
+.yeni-tarif-ekle textarea,
+.yeni-tarif-ekle input[type="password"] {
   width: 100%;
   padding: 0.7rem;
   border: 1px solid var(--ana-renk);
   border-radius: 6px;
   font: inherit;
+}
+#girisDugmesi {
+  margin-top: 1rem;
+}
+#girisAlani {
+  max-width: 500px;
+  margin: 2.5rem auto;
 }
 .yeni-tarif-ekle textarea {
   min-height: 90px;

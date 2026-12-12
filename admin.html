@@ -23,13 +23,24 @@
           <li><a href="site.html">Ana Sayfa</a></li>
           <li><a href="tarifler.html">Tarifler</a></li>
           <li><a href="hakkimizda.html">Hakkımızda</a></li>
-          <li><a href="admin.html">Yönetici</a></li>
+          <li><a href="admin.html" class="aktif-sayfa">Yönetici</a></li>
         </ul>
       </nav>
       <button id="tema" type="button">Karanlık</button>
     </header>
-
-    <main class="admin-paneli">
+    <section id="girisAlani" class="yeni-tarif-ekle">
+      <h2>Yönetici Girişi</h2>
+      <input
+        type="password"
+        id="yoneticiSifre"
+        placeholder="Yönetici şifresini girin"
+      />
+      <button type="button" id="girisDugmesi" class="btn-ekle">
+        Giriş Yap
+      </button>
+      <p id="girisMesaj" class="gizli"></p>
+    </section>
+    <main id="admin-paneli" class="admin-paneli gizli">
       <section class="yeni-tarif-ekle">
         <h2>Yeni Tarif Ekle</h2>
         <form>
