@@ -54,6 +54,25 @@
               <td><input id="tarifAdi" type="text" /></td>
             </tr>
             <tr>
+              <td>Kategori:</td>
+              <td>
+                <select id="tarifKategori">
+                  <option value="sicak">Sıcak Kahve</option>
+                  <option value="soguk">Soğuk Kahve</option>
+                  <option value="bitki-cayi">Bitki Çayı</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td>Sıcaklık:</td>
+              <td>
+                <select id="tarifSicaklik">
+                  <option value="Sıcak">Sıcak</option>
+                  <option value="Soğuk">Soğuk</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
               <td>Malzemeler:</td>
               <td><textarea id="malzemeler"></textarea></td>
             </tr>
@@ -83,23 +102,7 @@
               <th>İşlemler</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td>
-                <img
-                  src="../images/turk_kahvesi.jpg"
-                  alt="Türk Kahvesi"
-                  width="50"
-                />
-              </td>
-              <td>Türk Kahvesi</td>
-              <td>Sıcak Kahve</td>
-              <td>
-                <button class="btn-duzenle" type="button">Düzenle</button>
-                <button class="btn-sil" type="button">Sil</button>
-              </td>
-            </tr>
-          </tbody>
+          <tbody id="tarifTabloGovdesi"></tbody>
         </table>
       </section>
     </main>

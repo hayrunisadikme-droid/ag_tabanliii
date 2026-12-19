@@ -69,8 +69,16 @@ article {
 }
 article img {
   max-width: 100%;
+  max-height: 220px;
+  width: auto;
   height: auto;
+  display: block;
+  margin: 0 auto;
   border-radius: 8px;
+}
+
+article h2 {
+  text-align: left;
 }
 h3,
 h4 {
@@ -213,7 +221,8 @@ h2 {
 }
 .yeni-tarif-ekle input[type="text"],
 .yeni-tarif-ekle textarea,
-.yeni-tarif-ekle input[type="password"] {
+.yeni-tarif-ekle input[type="password"],
+.yeni-tarif-ekle select {
   width: 100%;
   padding: 0.7rem;
   border: 1px solid var(--ana-renk);
