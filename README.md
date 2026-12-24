@@ -18,6 +18,22 @@ Ağ Tabanlı Programlamaya Giriş Dönem Projesi
 - HTML5
 - CSS3 (Flexbox, Grid, `@media` sorguları)
 - JavaScript (DOM manipülasyonu, `localStorage`, JSON)
+- 
+## Klasör Yapısı
+
+```text
+ag_tabanliii/
+├── html/
+│   ├── site.html          # Ana sayfa (öne çıkan ilk 3 tarif)
+│   ├── tarifler.html      # Tüm tarifler ve kategori filtreleme
+│   ├── hakkimizda.html    # Hakkımızda sayfası
+│   └── admin.html         # Yönetici girişi ve CRUD paneli
+├── css/
+│   └── stil.css           # Ortak stiller, karanlık mod ve @media kuralları
+├── java/
+│   └── uygulama.js        # Dinamik listeleme, filtreleme, tema ve localStorage
+├── images/                # Site logosu ve içecek görselleri
+└── README.md
 
 ## Nasıl Çalıştırılır?
 
