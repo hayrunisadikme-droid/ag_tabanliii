@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haydi Gel İçelim | Pratik Kahve ve Çay Tarifleriniz</title>
+    <link rel="stylesheet" href="../css/stil.css" />
+    <script src="../java/uygulama.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="site.html">
+        <img
+          src="../images/site_logo.jpg"
+          alt="haydigelicelim"
+          width="75"
+          height="75"
+        />
+      </a>
+      <h1>Haydi Gel İçelim</h1>
+
+      <nav>
+        <ul>
+          <li><a href="site.html">Ana Sayfa</a></li>
+          <li><a href="tarifler.html" class="aktif-sayfa">Tarifler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="admin.html">Yönetici</a></li>
+        </ul>
+      </nav>
+      <button id="tema" type="button">Karanlık</button>
+    </header>
+    <section id="filtreler">
+      <button type="button" id="filtreTumu" class="aktif-filtre">Tümü</button>
+      <button type="button" id="filtreSicak">Sıcak Kahveler</button>
+      <button type="button" id="filtreSoguk">Soğuk Kahveler</button>
+      <button type="button" id="filtreBitki">Bitki Çayları</button>
+    </section>
+    
+    <main id="tarif_listesi"></main>
+
+    <footer>
+      <p>&copy; 2026 Haydi Gel İçelim &middot;</p>
+      <a href="#top">Yukarı Çık</a>
+    </footer>
+  </body>
+</html>
