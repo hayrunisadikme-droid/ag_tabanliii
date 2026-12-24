@@ -18,7 +18,7 @@ Ağ Tabanlı Programlamaya Giriş Dönem Projesi
 - HTML5
 - CSS3 (Flexbox, Grid, `@media` sorguları)
 - JavaScript (DOM manipülasyonu, `localStorage`, JSON)
-- 
+
 ## Klasör Yapısı
 
 ```text
