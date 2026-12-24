@@ -34,7 +34,7 @@ ag_tabanliii/
 │   └── uygulama.js        # Dinamik listeleme, filtreleme, tema ve localStorage
 ├── images/                # Site logosu ve içecek görselleri
 └── README.md
-
+```
 ## Nasıl Çalıştırılır?
 
 1. Projeyi bilgisayarınıza indirin.
